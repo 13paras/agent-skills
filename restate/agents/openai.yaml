@@ -1,0 +1,5 @@
+interface:
+  display_name: "Restate"
+  short_description: "Say back my goals and problem in my voice"
+policy:
+  allow_implicit_invocation: false
